@@ -1,0 +1,65 @@
+#################################
+# PYTHON / FASTAPI
+#################################
+# Virtual environment
+myenv/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Test & coverage
+.coverage
+htmlcov/
+
+# Env variables
+*.env
+.env.*
+
+#################################
+# REACT / FRONTEND
+#################################
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Cache
+.npm/
+.yarn/
+.pnpm-store/
+.cache/
+
+# Env config
+*.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+#################################
+# IDE
+#################################
+.idea/
+*.swp
